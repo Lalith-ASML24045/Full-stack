@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            width: 360px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        #hoverBox {
+            background-color: lightcoral;
+            padding: 20px;
+            text-align: center;
+            border-radius: 6px;
+            margin: 10px 0;
+            transition: 0.3s;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #43a047;
+        }
+
+        input {
+            width: 100%;
+            padding: 7px;
+            margin-top: 8px;
+        }
+
+        .msg {
+            font-size: 14px;
+            margin-top: 5px;
+            color: #333;
+        }
+    </style>
+
+    <script>
+        function showAlert() {
+            alert("Button click event triggered");
+        }
+
+        function mouseEnter() {
+            document.getElementById("hoverBox").innerHTML = "Mouse is inside"; 
+            document.getElementById("hoverBox").style.backgroundColor = "lightgreen";
+        }
+
+        function mouseLeave() {
+            document.getElementById("hoverBox").innerHTML = "Hover over this box";
+            document.getElementById("hoverBox").style.backgroundColor = "lightcoral";
+        }
+
+        function keyEvent() {
+            document.getElementById("keyMsg").innerHTML =
+                "Keyboard event detected";
+        }
+
+        function submitForm() {
+            document.getElementById("submitMsg").innerHTML =
+                "Form submitted successfully";
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Event Handling Demo</h2>
+
+    <button onclick="showAlert()">Click Event</button>
+
+    <div id="hoverBox" onmouseenter="mouseEnter()" onmouseleave="mouseLeave()">
+        Hover over this box
+    </div>
+
+    <input type="text" placeholder="Type here"
+           onkeydown="keyEvent()">
+    <p id="keyMsg" class="msg"></p>
+
+    <form onsubmit="return submitForm()">
+        <button type="submit">Submit Form</button>
+    </form>
+
+    <p id="submitMsg" class="msg"></p>
+
+</div>
+
+</body>
+</html>

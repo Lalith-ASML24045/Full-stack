@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        #box {
+            margin-top: 15px;
+            padding: 20px;
+            text-align: center;
+            background-color: lightblue;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        button {
+            margin: 5px 0;
+            width: 100%;
+            padding: 8px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #43a047;
+        }
+    </style>
+
+    <script>
+        function changeContent() {
+            document.getElementById("text").innerHTML =
+                "Content updated using DOM Manipulation";
+        }
+
+        function changeStyle() {
+            let box = document.getElementById("box");
+            box.style.backgroundColor = "lightgreen";
+            box.style.fontWeight = "bold";
+        }
+
+        function toggleBox() {
+            let box = document.getElementById("box");
+
+            if (box.style.display === "none") {
+                box.style.display = "block";
+            } else {
+                box.style.display = "none";
+            }
+        }
+
+        function resetAll() {
+            document.getElementById("text").innerHTML = "Original Text";
+            let box = document.getElementById("box");
+            box.style.backgroundColor = "lightblue";
+            box.style.fontWeight = "normal";
+            box.style.display = "block";
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2 id="text">Original Text</h2>
+
+    <button onclick="changeContent()">Change Content</button>
+    <button onclick="changeStyle()">Change Style</button>
+    <button onclick="toggleBox()">Show / Hide Box</button>
+    <button onclick="resetAll()">Reset</button>
+
+    <div id="box">This box is controlled by JavaScript</div>
+
+</div>
+
+</body>
+</html>

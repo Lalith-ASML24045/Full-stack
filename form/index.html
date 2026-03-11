@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Industrial Visit Consent Form</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #eef7f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            width: 600px;
+            background-color: #ffffff;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #bbb;
+        }
+
+        h2{
+            text-align: center;
+            color: #2e7d32;
+        }
+
+        p{
+            font-size: 14px;
+            color: #444;
+            text-align: center;
+        }
+
+        hr{
+            margin: 20px 0;
+            border: 1px solid #c8e6c9;
+        }
+
+        label{
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        textarea{
+            resize: none;
+        }
+
+        button{
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #66bb6a;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #43a047;
+        }
+
+        .note{
+            margin-top: 20px;
+            font-size: 13px;
+            color: #555;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Industrial Visit  Parent Consent Form</h2>
+    <p>AMET College | Kerala Industrial Visit</p>
+
+    <hr>
+
+    <form>
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter student name">
+
+        <label>Register Number</label>
+        <input type="text" placeholder="Enter register number">
+
+        <label>Department & Year</label>
+        <input type="text" placeholder="Eg: CSE – 2nd Year">
+
+        <label>Parent / Guardian Name</label>
+        <input type="text" placeholder="Enter parent name">
+
+        <label>Parent Contact Number</label>
+        <input type="text" placeholder="Enter mobile number">
+
+        <label>Industrial Visit Details</label>
+        <textarea rows="4" readonly>
+Destination: Kerala
+Duration: 2 Nights / 3 Days
+Travel: College Bus
+Accommodation & Food: Provided
+Visit includes IT Company for real-time industry experience
+        </textarea>
+
+        <label>Parent Consent</label>
+        <textarea rows="3" placeholder="I hereby give consent for my ward to attend the industrial visit"></textarea>
+
+        <label>Parent Signature (Type Name)</label>
+        <input type="text" placeholder="Parent signature">
+
+        <button type="submit">Submit Consent</button>
+    </form>
+
+    <div class="note">
+        <p>This form must be filled by the parent or guardian.</p>
+        <p>Industrial Visit organized by AMET College.</p>
+    </div>
+</div>
+
+</body>
+</html>
